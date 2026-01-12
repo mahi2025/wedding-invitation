@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ebenezer & Habtam's Wedding</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Playfair+Display:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header & Hero Section -->
+    <header>
+        <h1 class="couple-names script-font">Ebenezer<span>&</span> Habtam</h1>
+        <div class="divider"></div>
+        <p class="wedding-date">Jan 24, 2026 | Abo Mekanisa Mekane Yesus Church</p>
+        
+    </header>
+
+    <section class="our-story">
+        <div class="container">
+            <div class="story-content">
+                <div class="story-text">
+              
+                    <p>"አድርገህልኛልና ለዘላለም አመሰግንሃለሁ፥ በቅዱሳንህም ዘንድ መልካም ነውና ስምህን ተስፋ አደርጋለሁ፡፡"    መዝ 52፥9 </p>
+                    <br>
+                    
+                </div>
+                <div class="couple-image">
+                   <p>"Because You have done it, I will thank You forever; and in the presence of Your saints I will put my hope in Your name, for it is good."    Psalm 52:9</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Details Section -->
+    <section class="wedding-details">
+        <div class="container">
+            <h2 class="section-title script-font">Wedding Details</h2>
+            <div class="details-container">
+                <div class="detail-card">
+                    <i class="fas fa-calendar-alt"></i>
+                    <h3>When</h3>
+                    <p>January 24, 2026</p>
+                    <p>Ceremony: 2:00 PM
+                    </p>
+                    
+                </div>
+                <div class="detail-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Where</h3>
+                    <p> Abo Mekanisa Mekane Yesus Church</p>
+                    <p>መካኒሳ መካነ ኢየሱስ ማህበረ ምዕመን </p>
+                    <p>መካኒሳ አቦ ማዞሪያ </p>
+                </div>
+                <div class="detail-card">
+                    <i class="fas fa-calendar-alt"></i>
+                    <h3>ሰዓት</h3>
+                     <p>ጥር 16, 2018 ዓ.ም</p>
+                   <p>ከሰዓት 8:00 
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- Photo Gallery -->
+<section class="gallery-section">
+    <div class="container">
+        <h2 class="section-title script-font">Our Moments</h2>
+
+        <div class="gallery-flex">
+            <img src="images/1.png" class="img1" alt="Image 1">
+            <img src="images/4.jpg" class="img2" alt="Image 2">
+
+            <img src="images/3.png" class="img3" alt="Image 3">
+            <img src="images/9.jpg" class="img4" alt="Image 4">
+
+            <img src="images/5.JPG" class="img5" alt="Image 5">
+            <img src="images/6.png" class="img6" alt="Image 6">
+
+            <img src="images/7.JPG" class="img7" alt="Image 7">
+            <img src="images/8.png" class="img8" alt="Image 8">
+        </div>
+    </div>
+</section>
+
+    <!-- RSVP Section -->
+   <section class="rsvp-section">
+    <div class="container">
+        <h2 class="section-title script-font">RSVP</h2>
+        <!-- message container -->
+        <div id="rsvpMessage" style="display: none; text-align: center; margin: 20px 0; padding: 15px; border-radius: 5px; background-color: #f8f9fa; max-width: 800px; margin-left: auto; margin-right: auto;"></div>
+        
+        <div class="rsvp-form">
+        <form id="rsvpForm" action="https://docs.google.com/forms/d/e/1FAIpQLSfmtSdKHAlgnQMR6aW5tueQMyTrsmF60sqImEkvmFzRXvO63A/formResponse" method="POST">
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="entry.2005620554" class="form-control" required>
+                </div>
+                
+                <div class="form-group">
+                    <label class="attend">Will you attend? *</label>
+                    <div class="radio-group">
+                        <div class="radio-option">
+                            <input type="radio" id="attend-yes" name="entry.1045781291" value="yes" required>
+                            <label for="attend-yes">Yes, I'll be there!</label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="attend-no" name="entry.1045781291" value="no" required>
+                            <label for="attend-no">Sorry, I can't make it</label>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" class="form-control" rows="4" name="entry.1065046570"></textarea>
+                </div>
+                
+                <button type="submit" class="btn" style="width: 100%;">Submit</button>
+            </form>
+        </div>
+    </div>
+</section>
+
+    <footer>
+        <div class="container">
+            <p class="footer-text script-font" style="font-size: 2rem;">We can't wait to celebrate with you!</p>
+            <br> <br>
+            <p class="copyright">© 2026 Ebenezer & Habtam's Wedding. All rights reserved.</p>
+            <br>
+            <p class="copyright" style="margin-top: 10px;">Made with <i class="fas fa-heart" style="color: #eb2946;"></i> for our special day</p>
+        </div>
+    </footer>
+
+    <script src="script.js"> </script>
+</body>
+</html>
